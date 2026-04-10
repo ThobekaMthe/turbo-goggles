@@ -1,0 +1,6 @@
+carbon-logger/
+├── models/             # Database Schemas (MongoDB)
+├── routes/             # API Endpoints (Express)
+├── middleware/         # Auth & Security
+├── public/             # Frontend (HTML, CSS, JS)
+└── server.js           # Entry Point
